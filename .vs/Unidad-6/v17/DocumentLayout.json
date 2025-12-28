@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Unidad-6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Unidad-6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Projectile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Projectile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Projectile.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Projectile.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Player.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Player.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\GameState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:GameState.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Game.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Enemy.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1F70FAAD-9989-4D1A-9D21-B578A3552AC8}|Unidad-6.vcxproj|solutionrelative:Enemy.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Player.cpp",
+              "RelativeDocumentMoniker": "Player.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Player.cpp",
+              "RelativeToolTip": "Player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-27T08:53:40.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Player.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Player.hpp",
+              "RelativeDocumentMoniker": "Player.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Player.hpp",
+              "RelativeToolTip": "Player.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-27T08:53:18.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Game.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Game.cpp",
+              "RelativeDocumentMoniker": "Game.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Game.cpp",
+              "RelativeToolTip": "Game.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-27T08:52:43.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameState.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\GameState.hpp",
+              "RelativeDocumentMoniker": "GameState.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\GameState.hpp",
+              "RelativeToolTip": "GameState.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-27T12:02:16.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Projectile.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Projectile.hpp",
+              "RelativeDocumentMoniker": "Projectile.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Projectile.hpp",
+              "RelativeToolTip": "Projectile.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-25T07:28:05.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Enemy.cpp",
+              "RelativeDocumentMoniker": "Enemy.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Enemy.cpp",
+              "RelativeToolTip": "Enemy.cpp",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-27T08:55:12.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Game.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Game.hpp",
+              "RelativeDocumentMoniker": "Game.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Game.hpp",
+              "RelativeToolTip": "Game.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-27T08:52:19.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Projectile.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Projectile.cpp",
+              "RelativeDocumentMoniker": "Projectile.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Projectile.cpp",
+              "RelativeToolTip": "Projectile.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-28T00:54:02.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Unidad-6.cpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Unidad-6.cpp",
+              "RelativeDocumentMoniker": "Unidad-6.cpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Unidad-6.cpp",
+              "RelativeToolTip": "Unidad-6.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-25T07:15:11.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Enemy.hpp",
+              "DocumentMoniker": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Enemy.hpp",
+              "RelativeDocumentMoniker": "Enemy.hpp",
+              "ToolTip": "C:\\Users\\Axel\\source\\repos\\Nueva carpeta\\Unidad-6\\Enemy.hpp",
+              "RelativeToolTip": "Enemy.hpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-12-28T00:54:33.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
